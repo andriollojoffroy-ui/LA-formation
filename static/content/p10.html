@@ -1,0 +1,45 @@
+<h2>Formulaire de contact</h2>
+
+<p>
+Vous pouvez utiliser ce formulaire pour poser une question, demander un devis ou obtenir des informations.
+Je vous répondrai dans les meilleurs délais.
+</p>
+
+<form class="contact-form"
+      action="/traitement-contact"
+      method="post"
+      enctype="multipart/form-data"
+      data-no-ajax="true">
+
+  <div class="field">
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" required>
+  </div>
+
+  <div class="field">
+    <label for="email">Adresse email</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+
+  <div class="field">
+    <label for="sujet">Sujet</label>
+    <input type="text" id="sujet" name="sujet" required>
+  </div>
+
+  <div class="field">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+  </div>
+
+  <div class="field">
+    <label for="fichiers">Pièces jointes (optionnel)</label>
+    <input type="file" id="fichiers" name="fichiers" multiple>
+    <small>Formats acceptés : PDF, JPG, PNG, DOCX…</small>
+  </div>
+
+  <button type="submit">Envoyer</button>
+</form>
+
+<p style="margin-top:20px; color:#52606d;">
+Une fois envoyé, vous recevrez une confirmation automatique si votre adresse email est valide.
+</p>

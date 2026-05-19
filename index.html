@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>L.A FORMATION – Accueil</title>
+
+  <!-- Police corporate -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS corporate -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="/static/img/Logonom.jpeg" alt="Logo L.A FORMATION" class="logo">
+      </div>
+
+      <nav class="section-list">
+        <label class="label" id="goHome">🏠 Accueil</label>
+
+        <details class="section" open>
+          <summary>Formations Secourisme</summary>
+          <div class="sublist">
+            <label class="label" data-key="p1">Formation Sauveteur Secouriste du Travail (IN et MAC)</label>
+            <label class="label" data-key="p2">Initiation aux gestes de premiers secours</label>
+          </div>
+        </details>
+
+        <details class="section" open>
+          <summary>Prestations Qualité</summary>
+          <div class="sublist">
+            <label class="label" data-key="p3">Mise en place du Document Unique d'Evaluation des Risques (DUERP)</label>
+            <label class="label" data-key="p4">Accompagnement à la certification QUALIOPI</label>
+          </div>
+        </details>
+
+        <details class="section" open>
+          <summary>Contact</summary>
+          <div class="sublist">
+            <label class="label" data-key="p10">Formulaire de contact</label>
+            <label class="label" data-key="p11">Téléphone</label>
+          </div>
+        </details>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- HEADER -->
+      <header class="top">
+        <img src="/static/img/logo.jpeg" alt="Logo L.A FORMATION" class="title-logo">
+      </header>
+
+      <!-- ⭐ FRISE CHRONOLOGIQUE DANS UN ENCADRÉ (modèle "temps qui passe") ⭐ -->
+      <div class="timeline-box">
+        <h2 class="timeline-title">Evolution de l'entreprise</h2>
+
+        <div class="timeline-minimal">
+
+          <!-- PISTE AVEC DATES -->
+          <div class="timeline-track"
+               role="img"
+               aria-label="Frise chronologique représentant l'avancement dans le temps"
+               data-start-year="2022"
+               data-last-year="2026"
+               data-target-year="Juin 2026">
+
+            <!-- Barre de progression -->
+            <div class="timeline-progress" data-progress="95" style="width:0;"></div>
+
+            <!-- Marqueurs -->
+            <div class="marker" style="left:5%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">08/2022</div>
+                <div class="text">Création de l'entreprise L.A Formation</div>
+              </div>
+            </div>
+
+            <div class="marker" style="left:12%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">10/2022</div>
+                <div class="text">Obtention formation Formatrice SST</div>
+              </div>
+            </div>
+
+            <div class="marker" style="left:25%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">02/2023</div>
+                <div class="text">Début des formations SST</div>
+              </div>
+            </div>
+
+            <div class="marker" style="left:40%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">11/2023</div>
+                <div class="text">Formation Auditeur Qualiopi certifié par l'AFNOR</div>
+              </div>
+            </div>
+
+            <div class="marker" style="left:65%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">11/2024</div>
+                <div class="text">Début des audits Qualiopi</div>
+              </div>
+            </div>
+
+            <div class="marker" style="left:95%;">
+              <span class="m-dot"></span>
+              <div class="info">
+                <div class="date">04/2026</div>
+                <div class="text">Plus de 72 sessions SST et 47 Audits</div>
+              </div>
+            </div>
+
+            <!-- ⭐ FLÈCHE EXTENSIBLE JUSQU’EN 2027 ⭐ -->
+            <div class="arrow-extend" aria-hidden="true"></div>
+
+          </div>
+
+          <!-- Légende -->
+<div class="timeline-legend" aria-hidden="true">
+  <div class="legend-item" style="left:5%;"><strong>08/2022</strong><div>Création</div></div>
+  <div class="legend-item" style="left:12%;"><strong>10/2022</strong><div>Formatrice SST</div></div>
+  <div class="legend-item" style="left:25%;"><strong>02/2023</strong><div>Début Formations SST</div></div>
+  <div class="legend-item" style="left:40%;"><strong>11/2023</strong><div>Formation Auditeur Qualiopi</div></div>
+  <div class="legend-item" style="left:65%;"><strong>11/2024</strong><div>Premiers Audits</div></div>
+  <div class="legend-item" style="left:95%;"><strong>04/2026</strong><div>Statistiques</div></div>
+</div>
+
+
+        </div>
+      </div>
+
+      <!-- CONTENU PRINCIPAL -->
+      <section id="mainContent" class="content">
+        <p>Bienvenue chez L.A FORMATION 🌿<br>Choisissez une section dans le menu à gauche.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- JS corporate -->
+  <script src="/static/js/app.js"></script>
+
+  <!-- Animation de progression -->
+  <script>
+    (function () {
+      const prog = document.querySelector('.timeline-progress');
+      if (!prog) return;
+      const target = Math.max(0, Math.min(100, Number(prog.dataset.progress || 0)));
+
+      requestAnimationFrame(() => {
+        prog.style.transition = 'width 900ms cubic-bezier(.2,.9,.2,1)';
+        prog.style.width = target + '%';
+      });
+
+      prog.setAttribute('role', 'progressbar');
+      prog.setAttribute('aria-valuemin', '0');
+      prog.setAttribute('aria-valuemax', '100');
+      prog.setAttribute('aria-valuenow', String(target));
+    })();
+  </script>
+
+  <!-- ⭐ Extension automatique de la flèche jusqu’en 2027 ⭐ -->
+  <script>
+    (function () {
+      const track = document.querySelector('.timeline-track');
+      const arrow = document.querySelector('.arrow-extend');
+      if (!track || !arrow) return;
+
+      const startYear  = Number(track.dataset.startYear);
+      const lastYear   = Number(track.dataset.lastYear);
+      const targetYear = Number(track.dataset.targetYear);
+
+      const trackWidth = track.getBoundingClientRect().width;
+      const yearsSpan  = lastYear - startYear;
+      const pxPerYear  = trackWidth / yearsSpan;
+
+      const extraYears = targetYear - lastYear;
+      const shaftWidth = Math.max(0, extraYears * pxPerYear);
+
+      const tipExtra = 28;
+
+      arrow.style.left = '100%';
+      arrow.style.width = (shaftWidth + tipExtra) + 'px';
+      arrow.style.transition = 'width 900ms cubic-bezier(.2,.9,.2,1)';
+    })();
+  </script>
+
+</body>
+</html>

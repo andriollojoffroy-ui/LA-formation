@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Confirmation</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <style>
+        .confirmation-box {
+            max-width: 600px;
+            margin: 120px auto;
+            padding: 40px;
+            background: #ffffff;
+            border-radius: 12px;
+            text-align: center;
+            font-family: Inter, sans-serif;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        .confirmation-box h1 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        .confirmation-box p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+    </style>
+
+    <script>
+        setTimeout(() => {
+            window.location.href = "/";
+        }, 3000);
+    </script>
+</head>
+
+<body>
+    <div class="confirmation-box">
+        <h1>Votre demande a bien été prise en compte 🌿</h1>
+        <p>Vous allez être redirigé automatiquement vers la page d’accueil.</p>
+    </div>
+</body>
+</html>
